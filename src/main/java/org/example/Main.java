@@ -15,7 +15,7 @@ public class Main {
         UserController userController = context.getBean(UserController.class);
         userController.CreateUser("Alice");
         userController.CreateUser("Ram");
-        userController.CreateUser("Harsh");
+        userController.CreateUser("Harish");
         userController.findAll();
 
         context.close();
